@@ -1,3 +1,5 @@
+本周人工识别了LevelDB和RocksDB的195+27（数字怎么来的见下表）个bug。
+
 | DB | 配置项个数 | issue个数(closed issue) | 用slow等关键词搜索后(closed issue) | 人工检查所有case后(perf-related)+(conf&perf-related) |
 | ------ | ------ | ------ | ------ | ------ |
 | [google/levelDB](https://github.com/google/leveldb) | [13](https://github.com/google/leveldb/blob/master/util/options.cc) | [376](https://github.com/google/leveldb/issues) | 27 | 8+**1** |
