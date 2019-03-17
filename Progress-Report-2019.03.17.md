@@ -2,3 +2,5 @@
 ![](https://s3-ap-northeast-1.amazonaws.com/haochenhe-public/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7+2019-03-17+%E4%B8%8B%E5%8D%886.55.28.png)
 
 2. 看新的mongodb和mysql（之前搜mysql没搜全）的bug共10个
+
+3. 准备开题报告
