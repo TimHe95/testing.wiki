@@ -1,6 +1,6 @@
 # 1.阅读论文
 
-## Redundant Loads: A Software Inefﬁciency Indicator  
+## Redundant Loads: A Software Inefficiency Indicator  
 * **会议：ICSE 2019**  
 * **作者**：威廉玛丽的[刘旭组](http://www.cs.wm.edu/~xl10/) 这位老师发的会议主要集中在“计算机体系结构/并行与分布计算/存储系统”领域的A会里面  
 
@@ -51,3 +51,11 @@ while (t < threshold) {
 * **会议：ICSE 2019**  
 * **作者**：Shan Lu组  
 
+### Motivation  
+网页的page-load time很重要，一个网页的加载可以看作网页中每个元素的加载，每个元素的加载都涉及到全栈的操作（前端-后端-数据库）。现有的工作主要致力于研究“栈”某一层（如数据库、前端js）的性能，而少关注于全栈的性能。为什么全栈的性能很重要呢？因为用户在访问网页的时候想知道到底是网页中的拿个元素加载最慢，开发者在开发软件的时候也想知道拿个元素拖了整个页面的后腿。这样可以帮助开发者更好的在开发过程中权衡好功能和性能的trade-off。
+
+想要帮助开发者做好这件事，作者认为应从两个方面着手：  
+* Understanding the performance cost behind every rendered web-page element 这一点比较好理解，就是如何分析出加载一个html元素所需要的时间。  
+* Exploring the performance-functionality trade-offs among different web-page designs 这一点意思是说：当前对于软件性能提升的工作主要集中于“性能bug”（即修复后不会对功能产生不利影响），但没有关注到那些需要牺牲一定功能才能提升性能的优化（比如一个很耗资源但没太大用处的功能应该被删掉）。ShanLu在之前调研ORM类软件性能bug的文章中指出“1/4的用户所报的软件性能问题最终的修复结果都是对软件功能进行了调整（或删除功能，或改变功能）”--实际上就是说这1/4性能bug的本质是开发者做出的、不好的、功能与性能的trade-off。所以作者认为在开发人员开发软件的过程中，如果能直观的展示一些这样的trade-off，就或许可以在开发时避免未来发生性能bug。
+
+### Solution  
