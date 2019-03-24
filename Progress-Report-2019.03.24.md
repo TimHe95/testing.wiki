@@ -59,3 +59,10 @@ while (t < threshold) {
 * Exploring the performance-functionality trade-offs among different web-page designs 这一点意思是说：当前对于软件性能提升的工作主要集中于“性能bug”（即修复后不会对功能产生不利影响），但没有关注到那些需要牺牲一定功能才能提升性能的优化（比如一个很耗资源但没太大用处的功能应该被删掉）。ShanLu在之前调研ORM类软件性能bug的文章中指出“1/4的用户所报的软件性能问题最终的修复结果都是对软件功能进行了调整（或删除功能，或改变功能）”--实际上就是说这1/4性能bug的本质是开发者做出的、不好的、功能与性能的trade-off。所以作者认为在开发人员开发软件的过程中，如果能直观的展示一些这样的trade-off，就或许可以在开发时避免未来发生性能bug。
 
 ### Solution  
+![](https://s3-ap-northeast-1.amazonaws.com/haochenhe-public/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7+2019-03-24+%E4%B8%8B%E5%8D%887.32.31.png)
+此图上半部分Panorama Estimator，是通过静态+动态的方法分析网页中的每个标签的复杂度，分析的方法不复杂，静态分析是分析复杂度（如On2或者On3），动态分析是用测试样例测试出具体的耗时。  
+此图下半部分Panorama Optimizer是用于给开发者一些trade-off选项（如图的Option1～Option3），如：
+(1) change the manner of content rendering (i.e., pagination or asynchronous loading)  
+(2) change the accuracy of the rendered contents (i.e., approximation)  
+(3) remove certain web-page contents from rendered contents.  
+
