@@ -61,8 +61,12 @@ while (t < threshold) {
 ### Solution  
 ![](https://s3-ap-northeast-1.amazonaws.com/haochenhe-public/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7+2019-03-24+%E4%B8%8B%E5%8D%887.32.31.png)
 此图上半部分Panorama Estimator，是通过静态+动态的方法分析网页中的每个标签的复杂度，分析的方法不复杂，静态分析是分析复杂度（如On2或者On3），动态分析是用测试样例测试出具体的耗时。  
-此图下半部分Panorama Optimizer是用于给开发者一些trade-off选项（如图的Option1～Option3），如：
+此图下半部分Panorama Optimizer是用于给开发者一些trade-off选项（如图的Option1～Option3），如：  
 (1) change the manner of content rendering (i.e., pagination or asynchronous loading)  
 (2) change the accuracy of the rendered contents (i.e., approximation)  
 (3) remove certain web-page contents from rendered contents.  
+此图的左边就是开发者的开发界面，包括了很多html页面元素  
+
+### 实验结果  
+这篇文章的实验最重要的部分是要验证他提出的这些trade-off是对开发者有帮助的。因此实验的方法就是作者把工具找到的12个软件的功能149个trade-off发给开发者，然他们来评价。首先这149个trade-off对网页的加载可以带来平均4.9倍的性能提升，其次是开发者们都认为展示这些trade-off不会有任何不留影响，且部分还认为这些trade-off的展示是十分有意义的。
 
