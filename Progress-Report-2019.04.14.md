@@ -13,3 +13,7 @@
 本周工作：阅读一篇关于配置调优的paper：Using Bad Learners to Find Good Configurations，还没读完，预计下周二读完。
 
 下周打算：读完上面那篇论文（演练还剩下两周，时间很少，决定暂时不考虑读论文了，先做调研工作--继续调研Squid和Varnish的bug。）；
+
+## 胡柳敏
+
+记录了26个性能bug，刚发给我，我下周细看
